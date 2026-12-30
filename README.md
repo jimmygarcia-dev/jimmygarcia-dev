@@ -1,28 +1,83 @@
 <div align="center">
 
-<p align="center">
-    <img src="./assets/banner.svg" alt="Jimmy García Banner" width="100%">
-</p>
+# JIMMY GARCÍA
 
-# Jimmy García
+### Senior Full Stack & Product Engineer
 
-### Senior Full Stack & AI Engineer • Founder @ NMDA Solutions
+[![Website](https://img.shields.io/badge/Portfolio-jimmygarcia.dev-EC5C2C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jimmygarcia.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-jimmygarcia--dev-29285A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jimmygarcia-dev)
 
-**Jimmy Ernesto García Contreras**, professionally known as Jimmy García.
+# GITHUB YEAR IN REVIEW · 2026
 
-Building software that solves real problems.
+*Building products, solving problems, and shipping software.*
 
-<p>
+</div>
 
-<img src="https://img.shields.io/badge/Founder-151B23?style=for-the-badge&logo=apachekafka&logoColor=EC5C2C">
+---
 
-<img src="https://img.shields.io/badge/SaaS%20Builder-151B23?style=for-the-badge&logo=icloud&logoColor=61DAFB">
+## 2026 · ACTIVITY
 
-<img src="https://img.shields.io/badge/Remote-151B23?style=for-the-badge&logo=github&logoColor=34D399">
+<div align="center">
 
-<img src="https://img.shields.io/badge/20%2B%20Years-151B23?style=for-the-badge&logo=clockify&logoColor=FBBF24">
+<!-- This graph reflects GitHub's available contribution history; it is not guaranteed to be a calendar-year-only report. -->
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=jimmygarcia-dev&bg_color=0B1020&color=EAEAEA&line=EC5C2C&point=F18C6B&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity"
+  alt="GitHub contribution activity graph"
+  width="100%"
+/>
 
-</p>
+</div>
+
+> **Annual snapshot:** GitHub's public profile calendar and third-party cards may use rolling or lifetime periods. Use the contribution calendar on your GitHub profile to verify the exact 2026 range before publishing annual totals.
+
+## GITHUB OVERVIEW
+
+<div align="center">
+
+<img
+  src="https://github-stats-extended.vercel.app/api?username=jimmygarcia-dev&show_icons=true&hide_border=true&bg_color=0B1020&title_color=EC5C2C&text_color=EAEAEA&icon_color=F18C6B"
+  alt="GitHub profile statistics"
+  height="175"
+/>
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs?username=jimmygarcia-dev&layout=compact&hide_border=true&bg_color=0B1020&title_color=EC5C2C&text_color=EAEAEA"
+  alt="Most used programming languages"
+  height="175"
+/>
+
+</div>
+
+## SELECTED PROJECTS
+
+<!-- Replace these five examples with the repositories you want to feature.
+     Use the exact repository slug in both the link and the title. -->
+
+<div align="center">
+
+| PROJECT | DESCRIPTION |
+|:--|:--|
+| **[Project 01](https://github.com/jimmygarcia-dev)** | Replace with a 1-line description of a 2026 project. |
+| **[Project 02](https://github.com/jimmygarcia-dev)** | Replace with a 1-line description of a 2026 project. |
+| **[Project 03](https://github.com/jimmygarcia-dev)** | Replace with a 1-line description of a 2026 project. |
+| **[Project 04](https://github.com/jimmygarcia-dev)** | Replace with a 1-line description of a 2026 project. |
+| **[Project 05](https://github.com/jimmygarcia-dev)** | Replace with a 1-line description of a 2026 project. |
+
+</div>
+
+## TECHNOLOGY
+
+<div align="center">
+
+<!-- Adjust this stack to match the technologies represented in your 2026 work. -->
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1020?style=flat-square&logo=typescript&logoColor=3178C6)
+![Vue.js](https://img.shields.io/badge/Vue.js-0B1020?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![React](https://img.shields.io/badge/React-0B1020?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-0B1020?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Astro](https://img.shields.io/badge/Astro-0B1020?style=flat-square&logo=astro&logoColor=FF5D01)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1020?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![.NET](https://img.shields.io/badge/.NET-0B1020?style=flat-square&logo=dotnet&logoColor=512BD4)
+![AWS](https://img.shields.io/badge/AWS-0B1020?style=flat-square&logo=amazonaws&logoColor=FF9900)
 
 </div>
 
@@ -30,125 +85,8 @@ Building software that solves real problems.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jimmygarcia-dev&show_icons=true&theme=react&bg_color=0D1117&hide_border=false&border_color=61DAFB&include_all_commits=true"/>
+**2026 — A year of building, learning and shipping.**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jimmygarcia-dev&layout=compact&theme=react&bg_color=0D1117&hide_border=false&border_color=61DAFB"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jimmygarcia-dev&theme=react&bg_color=0D1117&color=61DAFB&line=4899DB&point=61DAFB&area=true&hide_border=false"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🚀 Currently Building
-
-</div>
-
-```text
-NMDA Events
-
-A configurable SaaS platform for modern event management.
-
-✔ Event Registration
-✔ RSVP
-✔ QR Check-In
-✔ Badge Printing
-✔ Email Campaigns
-✔ WhatsApp Communication
-✔ Surveys
-✔ Interactive Experiences
-
-Next
-
-□ AI Features
-□ Analytics
-□ Seating Management
-```
-
----
-
-<div align="center">
-
-# ⚙️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=vue,react,ts,nodejs,spring,firebase,postgres,docker,astro,tailwind,git,vscode&perline=6"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🌎 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🟧 **NMDA Events** | Configurable Event Management SaaS |
-| 🌐 **jimmygarcia.dev** | Portfolio & Technical Blog |
-| 🏢 **NMDA Solutions** | Software Development Studio |
-
-</div>
-
----
-
-<div align="center">
-
-# 🤝 Connect
-
-<a href="https://jimmygarcia.dev">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://nmdasolutions.com">
-<img src="https://img.shields.io/badge/NMDA%20Solutions-EC5C2C?style=for-the-badge"/>
-</a>
-
-<a href="https://linkedin.com/in/jimmygarcia-dev">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:contact@nmdasolutions.com">
-<img src="https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=jimmygarcia-dev&theme=react&background=0D1117&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-```cpp
-while (alive)
-{
-    Learn();
-    Design();
-    Build();
-    Ship();
-}
-```
-
-</div>
-
----
-
-<div align="right">
-
-<img src="https://komarev.com/ghpvc/?username=jimmygarcia-dev&style=for-the-badge&color=61DAFB"/>
-
-<img src="https://img.shields.io/github/followers/jimmygarcia-dev?style=for-the-badge&color=61DAFB&labelColor=131b39"/>
+[ jimmygarcia.dev ](https://jimmygarcia.dev) · [ GitHub ](https://github.com/jimmygarcia-dev) · [ LinkedIn ](https://linkedin.com/in/jimmygarcia-dev)
 
 </div>
