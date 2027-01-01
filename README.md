@@ -1,154 +1,98 @@
 <div align="center">
 
-<p align="center">
-    <img src="./assets/banner.svg" alt="Jimmy García Banner" width="100%">
-</p>
+  <img src="./assets/banner.svg" alt="Jimmy García — Software & Product Engineering" width="100%"/>
 
-# Jimmy García
+  # Jimmy García
 
-### Senior Full Stack & AI Engineer • Founder @ NMDA Solutions
+  ### Senior Full Stack & Product Engineer
 
-**Jimmy Ernesto García Contreras**, professionally known as Jimmy García.
+  **Founder @ NMDA Solutions | Software Architect | SaaS Builder**
 
-Building software that solves real problems.
+  <p>
+    Building scalable software, digital products and
+    technology-driven business solutions since 2004.
+  </p>
 
-<p>
-
-<img src="https://img.shields.io/badge/Founder-151B23?style=for-the-badge&logo=apachekafka&logoColor=EC5C2C">
-
-<img src="https://img.shields.io/badge/SaaS%20Builder-151B23?style=for-the-badge&logo=icloud&logoColor=61DAFB">
-
-<img src="https://img.shields.io/badge/Remote-151B23?style=for-the-badge&logo=github&logoColor=34D399">
-
-<img src="https://img.shields.io/badge/20%2B%20Years-151B23?style=for-the-badge&logo=clockify&logoColor=FBBF24">
-
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jimmygarcia-dev&show_icons=true&theme=react&bg_color=0D1117&hide_border=false&border_color=61DAFB&include_all_commits=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jimmygarcia-dev&layout=compact&theme=react&bg_color=0D1117&hide_border=false&border_color=61DAFB"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jimmygarcia-dev&theme=react&bg_color=0D1117&color=61DAFB&line=4899DB&point=61DAFB&area=true&hide_border=false"/>
+  <p>
+    <a href="https://jimmygarcia.dev">
+      <img src="https://img.shields.io/badge/Portfolio-29285A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    </a>
+    <a href="https://nmdasolutions.com">
+      <img src="https://img.shields.io/badge/NMDA_Solutions-EC5C2C?style=for-the-badge&logoColor=white"/>
+    </a>
+    <a href="https://linkedin.com/in/jimmygarcia-dev">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    </a>
+    <a href="mailto:contact@nmdasolutions.com">
+      <img src="https://img.shields.io/badge/Contact-151A2D?style=for-the-badge&logo=gmail&logoColor=white"/>
+    </a>
+  </p>
 
 </div>
 
 ---
 
+## About Me
+
+I'm a Senior Full Stack & Product Engineer with over 20 years
+of experience designing, developing and delivering software
+solutions across web, mobile and cloud environments.
+
+My work combines software architecture, product engineering,
+business understanding and hands-on development.
+
+As the founder of **NMDA Solutions**, I focus on building
+scalable digital products that solve real business problems.
+
+- **Engineering:** Full stack development and software architecture.
+- **Product:** SaaS platforms and end-to-end product development.
+- **Frontend:** Modern, scalable and component-driven applications.
+- **Backend:** APIs, serverless architectures and cloud integrations.
+- **AI:** AI-assisted software engineering and development workflows.
+- **Business:** Digital transformation and process automation.
+
+---
+
+## Featured Product
+
 <div align="center">
 
-# 🚀 Currently Building
+  <a href="https://events.nmdasolutions.com">
+    <img src="https://img.shields.io/badge/NMDA_EVENTS-EC5C2C?style=for-the-badge&logoColor=white"/>
+  </a>
+
+  ### Event Management SaaS Platform
+
+  A configurable, multi-organization platform designed to
+  simplify event management and attendee engagement.
+
+  [Explore Platform](https://events.nmdasolutions.com) ·
+  [NMDA Solutions](https://nmdasolutions.com)
 
 </div>
+
+### Platform Capabilities
+
+| Event Management | Engagement |
+|:---|:---|
+| Organization Hub | Interactive Experiences |
+| Public Event Portals | Surveys & Feedback |
+| Event Registration | Live QR Codes |
+| RSVP Management | QR Check-In |
+| Badge Printing | Email Communications |
+| Configurable Catalogs | Consolidated Excel Exports |
+
+### Architecture
 
 ```text
-NMDA Events
-
-A configurable SaaS platform for modern event management.
-
-✔ Event Registration
-✔ RSVP
-✔ QR Check-In
-✔ Badge Printing
-✔ Email Campaigns
-✔ WhatsApp Communication
-✔ Surveys
-✔ Interactive Experiences
-
-Next
-
-□ AI Features
-□ Analytics
-□ Seating Management
-```
-
----
-
-<div align="center">
-
-# ⚙️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=vue,react,ts,nodejs,spring,firebase,postgres,docker,astro,tailwind,git,vscode&perline=6"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🌎 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🟧 **NMDA Events** | Configurable Event Management SaaS |
-| 🌐 **jimmygarcia.dev** | Portfolio & Technical Blog |
-| 🏢 **NMDA Solutions** | Software Development Studio |
-
-</div>
-
----
-
-<div align="center">
-
-# 🤝 Connect
-
-<a href="https://jimmygarcia.dev">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://nmdasolutions.com">
-<img src="https://img.shields.io/badge/NMDA%20Solutions-EC5C2C?style=for-the-badge"/>
-</a>
-
-<a href="https://linkedin.com/in/jimmygarcia-dev">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:contact@nmdasolutions.com">
-<img src="https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=jimmygarcia-dev&theme=react&background=0D1117&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-```cpp
-while (alive)
-{
-    Learn();
-    Design();
-    Build();
-    Ship();
-}
-```
-
-</div>
-
----
-
-<div align="right">
-
-<img src="https://komarev.com/ghpvc/?username=jimmygarcia-dev&style=for-the-badge&color=61DAFB"/>
-
-<img src="https://img.shields.io/github/followers/jimmygarcia-dev?style=for-the-badge&color=61DAFB&labelColor=131b39"/>
-
-</div>
+┌─────────────────────────────────────────┐
+│           NMDA Events Platform          │
+├─────────────────────────────────────────┤
+│  Vue 3 · TypeScript · Vite · Pinia      │
+├─────────────────────────────────────────┤
+│  Node.js · Express · REST APIs          │
+├─────────────────────────────────────────┤
+│  Firebase · Firestore · Serverless      │
+├─────────────────────────────────────────┤
+│  Netlify · Resend · Cloud Integrations  │
+└─────────────────────────────────────────┘
